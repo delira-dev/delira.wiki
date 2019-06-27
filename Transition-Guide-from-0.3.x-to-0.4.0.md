@@ -344,4 +344,4 @@ experiment.save()
 model = experiment.run(manager_train, manager_val)
 ```
 
-Hopefully the changes from delira 0.3.2 to delira 0.4.0 are now clear to you. If there are any questions left, feel free to contact us. The best way to do so is via our [slack community](https://join.slack.com/t/deliradev/shared_invite/enQtNjI1MjA4MjQzMzQ2LTUzNTQ0MjQyNjJjNzgyODczY2Y1YjYxNjA3ZmQ0MGFhODhkYzQ4M2RjMGM1YWM3YWU5MDM0ZjdiNTQ4MmQ0ZDk) or by just opening an issue at this repo.
+Hopefully the changes from delira 0.3.2 to delira 0.4.0 are now clear to you. 
